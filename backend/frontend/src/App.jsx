@@ -3,7 +3,8 @@ import React, { useState, useEffect } from 'react';
 import { BookOpen, Play, Cpu } from 'lucide-react';
 import Simulator from './Simulator';
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api";
+const API_BASE = "https://onrender.com";
+
 
 
 export default function App() {

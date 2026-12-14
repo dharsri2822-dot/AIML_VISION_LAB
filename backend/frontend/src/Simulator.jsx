@@ -2,7 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Upload, FileSpreadsheet, Radio } from 'lucide-react';
 import TopicLab from './TopicLab';
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api";
+const API_BASE = "https://onrender.com";
+
 
 
 export default function Simulator({ selectedAlgo }) {
