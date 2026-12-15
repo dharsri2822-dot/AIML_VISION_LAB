@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { BookOpen, Play, Cpu } from 'lucide-react';
 import Simulator from './Simulator';
 
-const API_BASE = "https://onrender.com";
+const API_BASE = "/api";
 
 
 

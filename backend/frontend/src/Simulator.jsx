@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Upload, FileSpreadsheet, Radio } from 'lucide-react';
 import TopicLab from './TopicLab';
 
-const API_BASE = "https://onrender.com";
+const API_BASE = "/api";
 
 
 

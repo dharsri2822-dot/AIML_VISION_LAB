@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Cpu } from 'lucide-react';
 
-const API_BASE = "https://onrender.com";
+const API_BASE = "/api";
 
 export default function TopicLab({ selectedAlgo }) {
   const [result, setResult] = useState(null);
